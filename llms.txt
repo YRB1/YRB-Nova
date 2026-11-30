@@ -30,6 +30,7 @@
 ## Blog
 
 <!-- AUTO-POSTS:START -->
+- [Domain, Hosting and Email Explained in Plain English (UK)](https://yrbnova.com/blog/domain-hosting-email-explained.html): What a domain name, web hosting and business email actually are, what each roughly costs in the UK, who should own them, and the mistakes that lock you out.
 - [Template vs Custom Website: Honest Pros and Cons (UK)](https://yrbnova.com/blog/template-vs-custom-website.html): Template website or custom build? The real pros and cons for UK small businesses, what each costs over time, and how to pick, from a studio that uses both.
 - [How to Show Up in ChatGPT and AI Search as a Local Business](https://yrbnova.com/blog/chatgpt-ai-search-local-business.html): Want ChatGPT and Google's AI answers to mention your business? What Google and OpenAI actually say, what to fix on your site, and what to ignore.
 - [What a Hair Stylist Website Needs (Real UK Example)](https://yrbnova.com/blog/hair-stylist-website.html): A page-by-page look at what a hair stylist website needs, using the real site we built for Styled By KY in Derby. Prices, booking, deposits and rules.
