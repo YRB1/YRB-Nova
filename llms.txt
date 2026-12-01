@@ -30,6 +30,7 @@
 ## Blog
 
 <!-- AUTO-POSTS:START -->
+- [How to Brief a Web Designer: A Simple UK Template](https://yrbnova.com/blog/how-to-brief-a-web-designer.html): What to tell a web designer before they start, with a copy-and-fill brief template, so your small business site comes back right first time.
 - [Domain, Hosting and Email Explained in Plain English (UK)](https://yrbnova.com/blog/domain-hosting-email-explained.html): What a domain name, web hosting and business email actually are, what each roughly costs in the UK, who should own them, and the mistakes that lock you out.
 - [Template vs Custom Website: Honest Pros and Cons (UK)](https://yrbnova.com/blog/template-vs-custom-website.html): Template website or custom build? The real pros and cons for UK small businesses, what each costs over time, and how to pick, from a studio that uses both.
 - [How to Show Up in ChatGPT and AI Search as a Local Business](https://yrbnova.com/blog/chatgpt-ai-search-local-business.html): Want ChatGPT and Google's AI answers to mention your business? What Google and OpenAI actually say, what to fix on your site, and what to ignore.

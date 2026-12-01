@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] How to brief a web designer (so you get what you actually want)
 - [ ] The five pages every small business website needs (and the ones it doesn't)
 - [ ] Plumber website must-haves (with our concept site as an example)
 - [ ] Electrician website must-haves (with our concept site as an example)
@@ -27,6 +26,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Location pages for businesses that cover several towns (without spam)
 
 ## Done
+- [x] 2026-12-01: How to Brief a Web Designer: A Simple UK Template (how-to-brief-a-web-designer)
 - [x] 2026-11-30: Domain, Hosting and Email Explained in Plain English (UK) (domain-hosting-email-explained)
 - [x] 2026-11-26: Template vs Custom Website: Honest Pros and Cons (UK) (template-vs-custom-website)
 - [x] 2026-11-25: How to Show Up in ChatGPT and AI Search as a Local Business (chatgpt-ai-search-local-business)
