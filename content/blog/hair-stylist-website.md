@@ -103,7 +103,7 @@ You can start on most of this before you have a website:
 
 ## Where we come in
 
-We build websites for stylists, barbers and salons as fixed-price packages: £350, £600 or £800, paid once, with optional hosting and support from £10 a month. Booking flows with card deposits, like the one above, are bigger builds, so we'll tell you upfront what yours would involve. Everything is on our [services and prices page](../services.html), and you can see Styled By KY alongside our other builds on our [work page](../work.html).
+We build websites for stylists, barbers and salons as fixed-price packages: £499, £799 or £1,199, paid once, with optional hosting and support from £19 a month. Booking flows with card deposits, like the one above, are bigger builds, so we'll tell you upfront what yours would involve. Everything is on our [services and prices page](../services.html), and you can see Styled By KY alongside our other builds on our [work page](../work.html).
 
 Not sure where to start? Get a [free website audit](../free-website-audit.html) and we'll tell you plainly what we'd change first.
 
@@ -119,7 +119,7 @@ For long appointments it's usually worth it, because a deposit means a no-show c
 
 ### How much does a website for a hair stylist cost?
 
-It depends on who builds it and what it does. Our websites are fixed prices of £350, £600 or £800, paid once, with optional hosting and support at £10 a month or £100 a year.
+It depends on who builds it and what it does. Our websites are fixed prices of £499, £799 or £1,199, paid once, with optional hosting and support at from £19 a month.
 
 ### Should I put braiding prices on my website if they vary by length?
 

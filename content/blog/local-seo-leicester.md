@@ -106,7 +106,7 @@ You can't write the reviews for them, and you shouldn't. You can ask nicely and 
 
 ## Where we come in
 
-Every site we build includes on-page SEO from day one: proper titles, headings, fast loading and a layout that works on phones. Our packages are [fixed prices](../services.html): £350, £600 or £800, paid once, with optional hosting and support from £10 a month.
+Every site we build includes on-page SEO from day one: proper titles, headings, fast loading and a layout that works on phones. Our packages are [fixed prices](../services.html): £499, £799 or £1,199, paid once, with optional hosting and support from £19 a month.
 
 We're based in Leicestershire, so we know the difference between Wigston and Oadby (and we won't tell either of them you mixed them up). See our page on [web design in Leicester](../web-design-leicester.html), or grab a [free website audit](../free-website-audit.html) and we'll tell you what's holding your site back.
 

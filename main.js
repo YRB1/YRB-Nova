@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const list = [].concat((o && o.seasonal) || []);
         const now = Date.now();
         const live = list.filter(s => s && s.enabled && s.endsAt && !(s.startsAt && now < Date.parse(s.startsAt)) && now < Date.parse(s.endsAt));
-        const strength = s => s.amountOffPence ? s.amountOffPence : Math.round(80000 * (s.percentOff || 0) / 100);
+        const strength = s => s.amountOffPence ? s.amountOffPence : Math.round(119900 * (s.percentOff || 0) / 100);
         return live.sort((a, b) => strength(b) - strength(a))[0] || null;
     }
 
@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 '<button type="button" class="lead-popup-close" aria-label="Close">&times;</button>' +
                 '<p class="eyebrow">Before you go</p>' +
                 '<h2 id="lead-popup-title">Get ' + p.percentOff + '% off your website</h2>' +
-                '<p class="lead-popup-sub">Pop your email in and we\'ll show you a code for ' + p.percentOff + '% off any package. Fixed prices from £350, built from scratch and live in 2-5 days.</p>' +
+                '<p class="lead-popup-sub">Pop your email in and we\'ll show you a code for ' + p.percentOff + '% off any package. Fixed prices from £499, built from scratch and live in 2-5 days.</p>' +
                 '<form class="lead-popup-form" novalidate>' +
                     '<label class="sr-only" for="lead-popup-email">Email address</label>' +
                     '<input type="email" id="lead-popup-email" name="email" placeholder="you@business.co.uk" autocomplete="email" required>' +

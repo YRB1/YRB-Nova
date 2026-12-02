@@ -92,7 +92,7 @@ You can start fixing this before lunch:
 5. **Add one line on what changes the price.** For example, "Larger cars and heavy pet hair may cost more. We'll always tell you before we start."
 6. **Swap "DM for price" for a clear next step.** "Book online", "Get an instant quote" or "Send a photo for a fixed quote" all work.
 
-For what it's worth, we follow our own advice. Our [website packages and prices](../services.html) are on the page for anyone to see, from £350 for a one-page site.
+For what it's worth, we follow our own advice. Our [website packages and prices](../services.html) are on the page for anyone to see, from £499 for a one-page site.
 
 ## When "contact us" is still the right call
 

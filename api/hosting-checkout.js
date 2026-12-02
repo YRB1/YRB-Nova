@@ -1,9 +1,11 @@
 const Stripe = require('stripe');
 
-// Optional hosting & support add-on, billed automatically by Stripe as a subscription.
+// Optional hosting & care plans, billed monthly by Stripe as a subscription.
+// Existing subscribers on the old £10/month or £100/year plans keep their price: Stripe bills them as before.
 const PLANS = {
-    monthly: { label: 'Hosting & support (monthly)', amount: 1000, interval: 'month' },
-    yearly: { label: 'Hosting & support (yearly)', amount: 10000, interval: 'year' }
+    essential: { label: 'Essential Care plan', amount: 1900, interval: 'month' },
+    care: { label: 'Care plan', amount: 2900, interval: 'month' },
+    growth: { label: 'Growth Care plan', amount: 4900, interval: 'month' }
 };
 
 module.exports = async (req, res) => {
@@ -23,7 +25,7 @@ module.exports = async (req, res) => {
     }
 
     const plan = PLANS[body.plan];
-    if (!plan) return res.status(400).json({ error: 'Please choose monthly or yearly.' });
+    if (!plan) return res.status(400).json({ error: 'Please choose a care plan.' });
 
     const website = String(body.website || '').trim().slice(0, 200);
     const origin = `https://${req.headers.host || 'yrbnova.com'}`;
