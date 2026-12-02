@@ -114,7 +114,7 @@ Write like you'd explain it to a customer at the door. Short sentences, real num
 5. **Change every "Contact us" button** to something specific, like "Quote for a deep clean".
 6. **Add one line on what happens next,** such as when you reply and whether you visit first.
 
-If you want a second pair of eyes, our [free website audit](../free-website-audit.html) will tell you what your services page is missing. If you'd rather start fresh, our [websites are fixed prices](../services.html): £995, £1,795 or £2,995, paid once.
+If you want a second pair of eyes, our [free website audit](../free-website-audit.html) will tell you what your services page is missing. If you'd rather start fresh, our [websites are fixed prices](../services.html): £499, £799 or £1,199, paid once.
 
 ## FAQ
 

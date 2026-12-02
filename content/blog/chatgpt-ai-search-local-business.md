@@ -89,7 +89,7 @@ So if someone is charging you hundreds of pounds for an llms.txt file and an "AI
 
 ## Where we come in
 
-Every website we build includes on-page SEO: crawlable pages, proper headings, matching contact details and FAQ content written in plain English. Our fixed prices are £995, £1,795 or £2,995, paid once, with optional hosting and support at from £29 a month.
+Every website we build includes on-page SEO: crawlable pages, proper headings, matching contact details and FAQ content written in plain English. Our fixed prices are £499, £799 or £1,199, paid once, with optional hosting and support at from £19 a month.
 
 Our Black Friday offer is on right now: 30% off any website, with 5 spots only, ending Cyber Monday. Details are on our [services and prices page](../services.html).
 

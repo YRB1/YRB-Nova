@@ -3,9 +3,9 @@ const Stripe = require('stripe');
 // Optional hosting & care plans, billed monthly by Stripe as a subscription.
 // Existing subscribers on the old £10/month or £100/year plans keep their price: Stripe bills them as before.
 const PLANS = {
-    essential: { label: 'Essential Care plan', amount: 2900, interval: 'month' },
-    care: { label: 'Care plan', amount: 4900, interval: 'month' },
-    growth: { label: 'Growth Care plan', amount: 7900, interval: 'month' }
+    essential: { label: 'Essential Care plan', amount: 1900, interval: 'month' },
+    care: { label: 'Care plan', amount: 2900, interval: 'month' },
+    growth: { label: 'Growth Care plan', amount: 4900, interval: 'month' }
 };
 
 module.exports = async (req, res) => {

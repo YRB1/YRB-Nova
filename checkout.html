@@ -134,48 +134,43 @@
         <div class="order-summary">
             <h2>Choose Your Package</h2>
             <div class="pkg-select" id="pkg-select">
-                <div class="pkg-option" data-pkg="basic" data-amount="99500" data-name="Launch Website Package">
+                <div class="pkg-option" data-pkg="basic" data-amount="49900" data-name="Basic Website Package">
                     <div class="pkg-top">
-                        <span class="name">Launch</span>
-                        <span class="price">&pound;995</span>
+                        <span class="name">Basic</span>
+                        <span class="price">&pound;499</span>
                     </div>
                     <ul class="pkg-features">
-                        <li>Bespoke one-page design, no templates</li>
-                        <li>Copywriting written for you</li>
-                        <li>Enquiry form with instant alerts</li>
-                        <li>Google Business Profile set up</li>
-                        <li>On-page SEO and analytics</li>
-                        <li>2 rounds of revisions</li>
+                        <li>Custom layout (1 page)</li>
+                        <li>Mobile-friendly design</li>
+                        <li>Fast delivery (2 days)</li>
+                        <li>Basic on-page SEO</li>
                     </ul>
                 </div>
-                <div class="pkg-option" data-pkg="standard" data-amount="179500" data-name="Business Website Package">
+                <div class="pkg-option" data-pkg="standard" data-amount="79900" data-name="Standard Website Package">
                     <span class="pkg-badge">Recommended</span>
                     <div class="pkg-top">
-                        <span class="name">Business</span>
-                        <span class="price">&pound;1,795</span>
+                        <span class="name">Standard</span>
+                        <span class="price">&pound;799</span>
                     </div>
                     <ul class="pkg-features">
-                        <li>Everything in Launch</li>
-                        <li>Up to 6 pages, all copy written for you</li>
-                        <li>Work gallery and reviews showcase</li>
-                        <li>Quote or booking form</li>
-                        <li>Local SEO: Search Console, schema, sitemap</li>
-                        <li>30 days of post-launch support</li>
+                        <li>All Basic features</li>
+                        <li>2-3 pages (Home, Services, Contact)</li>
+                        <li>Portfolio / case study section</li>
+                        <li>Advanced SEO optimisation</li>
+                        <li>Standard revisions included</li>
                     </ul>
                 </div>
-                <div class="pkg-option" data-pkg="premium" data-amount="299500" data-name="Signature Website Package">
+                <div class="pkg-option" data-pkg="premium" data-amount="119900" data-name="Premium Website Package">
                     <div class="pkg-top">
-                        <span class="name">Signature</span>
-                        <span class="price">&pound;2,995</span>
+                        <span class="name">Premium</span>
+                        <span class="price">&pound;1,199</span>
                     </div>
                     <ul class="pkg-features">
-                        <li>Everything in Business</li>
+                        <li>All Standard features</li>
                         <li>Unlimited pages (within scope)</li>
-                        <li>Brand refresh: logo polish, colours, type</li>
-                        <li>Custom animations and interactions</li>
-                        <li>Integrations: bookings, payments, CRM</li>
-                        <li>3 months of Care plan included</li>
-                        <li>Priority build and 60 days of support</li>
+                        <li>Custom animations &amp; integrations</li>
+                        <li>Full branding support</li>
+                        <li>Priority delivery &amp; support</li>
                     </ul>
                 </div>
             </div>
@@ -193,7 +188,7 @@
             </div>
             <div class="order-total">
                 <span class="label">Total due today</span>
-                <span class="amount"><s id="order-list-price" hidden></s> <span id="order-total-amount">&pound;995</span></span>
+                <span class="amount"><s id="order-list-price" hidden></s> <span id="order-total-amount">&pound;499</span></span>
             </div>
 
             <div class="next-steps">
@@ -308,9 +303,9 @@
     const STRIPE_PUBLISHABLE_KEY = 'pk_live_51UEX3ZAw5Obc1sMAjbctXCCe6ObTsjrBkrhKms9n3zn6vEhBYwYuLN7UJOezixhHKc2Qdr1HqH87Fw51EJR5Qrgz00F1KzHmgo';
 
     const packages = {
-        basic: { amount: 99500, name: 'Launch Website Package', price: '£995' },
-        standard: { amount: 179500, name: 'Business Website Package', price: '£1,795' },
-        premium: { amount: 299500, name: 'Signature Website Package', price: '£2,995' }
+        basic: { amount: 49900, name: 'Basic Website Package', price: '£499' },
+        standard: { amount: 79900, name: 'Standard Website Package', price: '£799' },
+        premium: { amount: 119900, name: 'Premium Website Package', price: '£1,199' }
     };
 
     const params = new URLSearchParams(window.location.search);
@@ -335,7 +330,7 @@
         const list = [].concat((offers && offers.seasonal) || []);
         const now = Date.now();
         const live = list.filter(s => s && s.enabled && s.endsAt && !(s.startsAt && now < Date.parse(s.startsAt)) && now < Date.parse(s.endsAt));
-        const strength = s => s.amountOffPence ? s.amountOffPence : Math.round(299500 * (s.percentOff || 0) / 100);
+        const strength = s => s.amountOffPence ? s.amountOffPence : Math.round(119900 * (s.percentOff || 0) / 100);
         return live.sort((a, b) => strength(b) - strength(a))[0] || null;
     }
     function discountFor(o, list) {

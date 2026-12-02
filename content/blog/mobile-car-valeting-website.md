@@ -109,7 +109,7 @@ You can start on most of this without a new website:
 
 ## Where we come in
 
-We build valeting and detailing websites as fixed-price packages: £995, £1,795 or £2,995, paid once, with optional hosting and support from £29 a month. Full details are on our [services and prices page](../services.html), and you can see OTR Detailing and our other builds on our [work page](../work.html).
+We build valeting and detailing websites as fixed-price packages: £499, £799 or £1,199, paid once, with optional hosting and support from £19 a month. Full details are on our [services and prices page](../services.html), and you can see OTR Detailing and our other builds on our [work page](../work.html).
 
 Not sure what you need yet? Get a [free website audit](../free-website-audit.html) and we'll tell you plainly what we'd change first.
 
@@ -117,7 +117,7 @@ Not sure what you need yet? Get a [free website audit](../free-website-audit.htm
 
 ### How much does a website for a car valeting business cost?
 
-It varies a lot by who builds it. Our websites are fixed prices of £995, £1,795 or £2,995, paid once, with optional hosting and support at from £29 a month.
+It varies a lot by who builds it. Our websites are fixed prices of £499, £799 or £1,199, paid once, with optional hosting and support at from £19 a month.
 
 ### Should a mobile valeter put prices on their website?
 

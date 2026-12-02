@@ -102,7 +102,7 @@ These are the pages we talk people out of most often. None are wrong forever, ju
 
 Here's the honest bit. These are five *jobs*, not necessarily five separate pages. A new business can do all five as sections of one long page and it works fine on a phone, because scrolling is easier than tapping menus.
 
-That's how our packages line up. Launch (£995) is a single custom page, so the five jobs become five sections. Business (£1,795) gives you up to 6 pages, usually Home, Services and Contact, with your work and About story folded into the homepage. Signature (£2,995) gives you as many pages as the job needs, within scope. All three are one-off prices, and you can see what's in each on our [services and prices page](../services.html).
+That's how our packages line up. Basic (£499) is a single custom page, so the five jobs become five sections. Standard (£799) gives you 2 to 3 pages, usually Home, Services and Contact, with your work and About story folded into the homepage. Premium (£1,199) gives you as many pages as the job needs, within scope. All three are one-off prices, and you can see what's in each on our [services and prices page](../services.html).
 
 Our Christmas offer also gives 20% off any website booked before 24 December 2026.
 

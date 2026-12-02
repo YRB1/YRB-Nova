@@ -51,7 +51,7 @@ Being fair to both:
 **A website's weak spots**
 
 - **Nobody stumbles on it by accident** the way they stumble on a Reel. It needs Google, your Instagram bio and word of mouth to send people its way.
-- **It costs money upfront.** Ours start at £995 one-off for a one-page site, and there's optional hosting and support from £29 a month if you want us to look after it. Not a fortune, but not free either.
+- **It costs money upfront.** Ours start at £499 one-off for a one-page site, and there's optional hosting and support from £19 a month if you want us to look after it. Not a fortune, but not free either.
 - **A bad one is worse than none.** A slow, out-of-date site with a 2019 price list puts people off.
 
 ## A real example: two Instagram-first businesses
@@ -129,4 +129,4 @@ Yes. Putting your website in your bio is the most common way to connect the two.
 
 ### How much does a basic small business website cost in the UK?
 
-Prices vary a lot between designers. Our websites start at £995 one-off for a one-page site, with optional hosting and support from £29 a month, and all our [prices are on the services page](../services.html).
+Prices vary a lot between designers. Our websites start at £499 one-off for a one-page site, with optional hosting and support from £19 a month, and all our [prices are on the services page](../services.html).

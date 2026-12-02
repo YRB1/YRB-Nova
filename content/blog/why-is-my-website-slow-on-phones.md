@@ -117,7 +117,7 @@ The location pages are the trick worth stealing. Instead of an embedded Google M
 5. **List every widget on your homepage** and remove any you can't explain the point of.
 6. **Make sure your prices and phone number are real text,** not part of an image.
 
-If you'd rather someone else did the digging, get a [free website audit](../free-website-audit.html) and we'll test your site on a phone and tell you what we'd fix first. If it turns out a rebuild makes more sense, our [websites are fixed prices](../services.html) from £995.
+If you'd rather someone else did the digging, get a [free website audit](../free-website-audit.html) and we'll test your site on a phone and tell you what we'd fix first. If it turns out a rebuild makes more sense, our [websites are fixed prices](../services.html) from £499.
 
 ## FAQ
 
