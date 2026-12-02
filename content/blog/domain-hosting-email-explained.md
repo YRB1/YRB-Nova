@@ -3,8 +3,8 @@ title: Domain, Hosting and Email Explained in Plain English (UK)
 description: What a domain name, web hosting and business email actually are, what each roughly costs in the UK, who should own them, and the mistakes that lock you out.
 date: 2026-11-30
 category: Our Process
-image: /blog/img/yrb-nova-hosting-and-support-plans.webp
-imageAlt: The Hosting and support section of the YRB Nova services page. Two plan cards sit side by side on a dark background, Monthly and Yearly, above three ticks reading Your site kept online, Small content changes on request and Billed securely by Stripe
+image: /blog/img/yrb-nova-care-plans.webp
+imageAlt: The Hosting and care plans section of the YRB Nova services page. Three plan cards on a dark background: Essential at £29 a month, Care at £49 a month marked most popular, and Growth at £79 a month, each listing what's included, above ticks reading Your site kept online, Content changes on Care and Growth and Billed securely by Stripe
 ctaTitle: Not sure who owns your domain?
 ctaText: Send us your web address and we'll check it as part of a free website audit. We'll tell you what you've got, what it's costing you and what to sort first.
 ---
