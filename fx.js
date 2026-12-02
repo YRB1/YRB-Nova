@@ -258,9 +258,9 @@
 
     // ---------- "Which package fits?" finder ----------
     var PKGS = [
-        { key: 'basic', name: 'Basic', price: '£995', fit: 'You need a sharp, single page that gets you found and called, fast.', inc: ['One custom page, built from scratch', 'Mobile-friendly and fast', 'Live in about 2 days', 'Basic on-page SEO'] },
-        { key: 'standard', name: 'Standard', price: '£1,795', fit: 'You want a few proper pages and somewhere to show off your work. This is the one most businesses pick.', inc: ['Everything in Basic', '2-3 pages (Home, Services, Contact)', 'Portfolio or case study section', 'Advanced SEO and revisions'] },
-        { key: 'premium', name: 'Premium', price: '£2,995', fit: 'You want it all handled: as many pages as you need, custom features and your branding done properly.', inc: ['Everything in Standard', 'Unlimited pages (within scope)', 'Custom animations and integrations', 'Branding support and priority delivery'] }
+        { key: 'basic', name: 'Launch', price: '£995', fit: 'You want one bespoke page, written for you, that gets you found and called.', inc: ['Bespoke one-page design, no templates', 'Copywriting written for you', 'Enquiry form with instant alerts', 'Google Business Profile set up', 'On-page SEO and analytics'] },
+        { key: 'standard', name: 'Business', price: '£1,795', fit: 'You want a complete site that shows off your work and wins jobs for you. This is the one most businesses pick.', inc: ['Everything in Launch', 'Up to 6 pages, all copy written for you', 'Work gallery and reviews showcase', 'Quote or booking form', 'Local SEO: Search Console, schema, sitemap'] },
+        { key: 'premium', name: 'Signature', price: '£2,995', fit: 'You want the flagship: your brand refreshed, custom features and everything handled for you.', inc: ['Everything in Business', 'Unlimited pages (within scope)', 'Brand refresh: logo polish, colours, type', 'Custom animations and interactions', 'Integrations: bookings, payments, CRM', '3 months of Care plan included'] }
     ];
     var QUESTIONS = [
         { q: 'How many pages do you need?', a: [['Just one page', 0], ['A few: home, services, contact', 1], ['As many as it takes', 2]] },

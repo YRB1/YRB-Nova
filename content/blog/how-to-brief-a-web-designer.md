@@ -126,7 +126,7 @@ One or two pages is plenty for a small business. Clear bullet points beat a long
 
 ### Do I need my own logo before I brief a web designer?
 
-No. A simple text logo in a good font works for lots of small businesses. If you have one, send it in the best quality you've got. Our Premium package includes full branding support if you need more.
+No. A simple text logo in a good font works for lots of small businesses. If you have one, send it in the best quality you've got. Our Signature package includes full branding support if you need more.
 
 ### What if I don't know what I want my website to look like?
 

@@ -81,7 +81,7 @@ When the DMs start eating your day, that's the sign you need a proper site.
 
 ### How long did these websites take to build?
 
-Our Basic sites go live in about 2 days and bigger builds take up to 5. Booking systems and dashboards like the ones above take longer, because they need testing with real payments.
+Our Launch sites go live in about 2 days and bigger builds take up to 5. Booking systems and dashboards like the ones above take longer, because they need testing with real payments.
 
 ### Do I need a booking system on my website?
 

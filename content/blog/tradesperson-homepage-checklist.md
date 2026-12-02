@@ -132,7 +132,7 @@ Starting prices, yes. A "from" price for each main service lets customers check 
 
 ### How many pages does a tradesperson's website need?
 
-Plenty of trades do well with a homepage, a services page and a contact or quote page. Our Standard package covers exactly those for £1,795, paid once. A strong homepage matters more than a large number of pages.
+Plenty of trades do well with a homepage, a services page and a contact or quote page. Our Business package covers exactly those for £1,795, paid once. A strong homepage matters more than a large number of pages.
 
 ### Do I need a privacy policy on my trade website?
 
