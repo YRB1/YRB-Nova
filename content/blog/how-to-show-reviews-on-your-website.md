@@ -93,7 +93,7 @@ A separate "Testimonials" page that nobody clicks doesn't do much on its own. A 
 5. **Add one review** next to your main booking or quote button.
 6. **Delete anything you can't back up,** such as quotes with no name you can't trace, or reviews a mate wrote as a favour.
 
-If you'd like a second opinion, our [free website audit](../free-website-audit.html) looks at how your reviews and the rest of your site come across to a stranger. If you need a site that's built to show them properly, our [websites are fixed prices](../services.html): £499, £799 or £1,199, paid once.
+If you'd like a second opinion, our [free website audit](../free-website-audit.html) looks at how your reviews and the rest of your site come across to a stranger. If you need a site that's built to show them properly, our [websites are fixed prices](../services.html): £995, £1,795 or £2,995, paid once.
 
 ## FAQ
 

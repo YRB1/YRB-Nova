@@ -66,8 +66,8 @@ Custom also wins when your business has something a template doesn't expect. Sty
 
 Being fair to the other side:
 
-- **More money upfront.** Ours are fixed at £499, £799 or £1,199, paid once. That's a bigger cheque than a first month on a builder.
-- **Changes may need a person.** Unless you learn the code, edits go through whoever built it. Our optional hosting and support (from £19 a month) includes small content changes on request, but it's still an email rather than a button.
+- **More money upfront.** Ours are fixed at £995, £1,795 or £2,995, paid once. That's a bigger cheque than a first month on a builder.
+- **Changes may need a person.** Unless you learn the code, edits go through whoever built it. Our optional hosting and support (from £29 a month) includes small content changes on request, but it's still an email rather than a button.
 - **A bad custom site is worse than a good template.** "Custom" only means someone made it. Ask to see sites they've built and check them on your phone.
 
 ## The middle ground: a template built for your trade
@@ -116,7 +116,7 @@ Not automatically. Google cares about clear headings, useful words, fast pages a
 
 ### How much does a custom website cost in the UK?
 
-It varies a lot. Our cost guide puts freelancers and small studios at roughly £300 to £1,500 and agencies at £2,000 or more. Ours are fixed at £499, £799 or £1,199, paid once.
+It varies a lot. Our cost guide puts freelancers and small studios at roughly £300 to £1,500 and agencies at £2,000 or more. Ours are fixed at £995, £1,795 or £2,995, paid once.
 
 ### Can I switch from Wix or Squarespace to a custom website?
 

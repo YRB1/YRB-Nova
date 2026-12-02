@@ -134,7 +134,7 @@
         <div class="order-summary">
             <h2>Choose Your Package</h2>
             <div class="pkg-select" id="pkg-select">
-                <div class="pkg-option" data-pkg="basic" data-amount="49900" data-name="Basic Website Package">
+                <div class="pkg-option" data-pkg="basic" data-amount="99500" data-name="Basic Website Package">
                     <div class="pkg-top">
                         <span class="name">Basic</span>
                         <span class="price">&pound;350</span>
@@ -146,7 +146,7 @@
                         <li>Basic on-page SEO</li>
                     </ul>
                 </div>
-                <div class="pkg-option" data-pkg="standard" data-amount="79900" data-name="Standard Website Package">
+                <div class="pkg-option" data-pkg="standard" data-amount="179500" data-name="Standard Website Package">
                     <span class="pkg-badge">Recommended</span>
                     <div class="pkg-top">
                         <span class="name">Standard</span>
@@ -160,7 +160,7 @@
                         <li>Standard revisions included</li>
                     </ul>
                 </div>
-                <div class="pkg-option" data-pkg="premium" data-amount="119900" data-name="Premium Website Package">
+                <div class="pkg-option" data-pkg="premium" data-amount="299500" data-name="Premium Website Package">
                     <div class="pkg-top">
                         <span class="name">Premium</span>
                         <span class="price">&pound;800</span>
@@ -303,9 +303,9 @@
     const STRIPE_PUBLISHABLE_KEY = 'pk_live_51UEX3ZAw5Obc1sMAjbctXCCe6ObTsjrBkrhKms9n3zn6vEhBYwYuLN7UJOezixhHKc2Qdr1HqH87Fw51EJR5Qrgz00F1KzHmgo';
 
     const packages = {
-        basic: { amount: 49900, name: 'Basic Website Package', price: '£499' },
-        standard: { amount: 79900, name: 'Standard Website Package', price: '£799' },
-        premium: { amount: 119900, name: 'Premium Website Package', price: '£1,199' }
+        basic: { amount: 99500, name: 'Basic Website Package', price: '£995' },
+        standard: { amount: 179500, name: 'Standard Website Package', price: '£1,795' },
+        premium: { amount: 299500, name: 'Premium Website Package', price: '£2,995' }
     };
 
     const params = new URLSearchParams(window.location.search);
@@ -330,7 +330,7 @@
         const list = [].concat((offers && offers.seasonal) || []);
         const now = Date.now();
         const live = list.filter(s => s && s.enabled && s.endsAt && !(s.startsAt && now < Date.parse(s.startsAt)) && now < Date.parse(s.endsAt));
-        const strength = s => s.amountOffPence ? s.amountOffPence : Math.round(119900 * (s.percentOff || 0) / 100);
+        const strength = s => s.amountOffPence ? s.amountOffPence : Math.round(299500 * (s.percentOff || 0) / 100);
         return live.sort((a, b) => strength(b) - strength(a))[0] || null;
     }
     function discountFor(o, list) {

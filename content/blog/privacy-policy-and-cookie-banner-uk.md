@@ -110,7 +110,7 @@ One more thing: a banner can't fix a site that's loading things it shouldn't. Pl
 6. **If you have a banner, test it.** Click "reject", then check the pixel didn't fire anyway.
 7. **Add a "Cookie settings" link** to your footer so people can change their minds.
 
-Once the legal bits are sorted, our [free website audit](../free-website-audit.html) looks at the rest: speed, mobile, clarity and calls to action. If you'd rather start fresh, our [websites are fixed prices](../services.html): £499, £799 or £1,199, paid once. If you're adding online booking, our guide on [whether you need a booking system](booking-system-for-small-business-website.html) is a good next read.
+Once the legal bits are sorted, our [free website audit](../free-website-audit.html) looks at the rest: speed, mobile, clarity and calls to action. If you'd rather start fresh, our [websites are fixed prices](../services.html): £995, £1,795 or £2,995, paid once. If you're adding online booking, our guide on [whether you need a booking system](booking-system-for-small-business-website.html) is a good next read.
 
 ## FAQ
 

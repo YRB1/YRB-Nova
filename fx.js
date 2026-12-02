@@ -258,9 +258,9 @@
 
     // ---------- "Which package fits?" finder ----------
     var PKGS = [
-        { key: 'basic', name: 'Basic', price: '£499', fit: 'You need a sharp, single page that gets you found and called, fast.', inc: ['One custom page, built from scratch', 'Mobile-friendly and fast', 'Live in about 2 days', 'Basic on-page SEO'] },
-        { key: 'standard', name: 'Standard', price: '£799', fit: 'You want a few proper pages and somewhere to show off your work. This is the one most businesses pick.', inc: ['Everything in Basic', '2-3 pages (Home, Services, Contact)', 'Portfolio or case study section', 'Advanced SEO and revisions'] },
-        { key: 'premium', name: 'Premium', price: '£1,199', fit: 'You want it all handled: as many pages as you need, custom features and your branding done properly.', inc: ['Everything in Standard', 'Unlimited pages (within scope)', 'Custom animations and integrations', 'Branding support and priority delivery'] }
+        { key: 'basic', name: 'Basic', price: '£995', fit: 'You need a sharp, single page that gets you found and called, fast.', inc: ['One custom page, built from scratch', 'Mobile-friendly and fast', 'Live in about 2 days', 'Basic on-page SEO'] },
+        { key: 'standard', name: 'Standard', price: '£1,795', fit: 'You want a few proper pages and somewhere to show off your work. This is the one most businesses pick.', inc: ['Everything in Basic', '2-3 pages (Home, Services, Contact)', 'Portfolio or case study section', 'Advanced SEO and revisions'] },
+        { key: 'premium', name: 'Premium', price: '£2,995', fit: 'You want it all handled: as many pages as you need, custom features and your branding done properly.', inc: ['Everything in Standard', 'Unlimited pages (within scope)', 'Custom animations and integrations', 'Branding support and priority delivery'] }
     ];
     var QUESTIONS = [
         { q: 'How many pages do you need?', a: [['Just one page', 0], ['A few: home, services, contact', 1], ['As many as it takes', 2]] },

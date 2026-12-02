@@ -43,7 +43,7 @@ Prices are all over the place. The same cost guide puts hosting at anywhere from
 
 If you're on a builder like Wix or Squarespace, your hosting is part of your monthly plan. That's convenient, but it also means the design lives on their platform. We went through the pros and cons of that in our post on [template vs custom websites](template-vs-custom-website.html).
 
-For sites we build, hosting is optional and separate from the build price. Our care plans start from £19 a month if you want us to keep your site online, backed up and up to date, with content changes on the higher plans. We put our own hosting prices on the page, because we'd be hypocrites otherwise. Your website itself is still a one-off payment, and the full breakdown is on our [services and prices page](../services.html). You don't have to host with us. If you'd rather use another provider, that's your call.
+For sites we build, hosting is optional and separate from the build price. Our care plans start from £29 a month if you want us to keep your site online, backed up and up to date, with content changes on the higher plans. We put our own hosting prices on the page, because we'd be hypocrites otherwise. Your website itself is still a one-off payment, and the full breakdown is on our [services and prices page](../services.html). You don't have to host with us. If you'd rather use another provider, that's your call.
 
 ## Business email: hello@yourbusiness.co.uk
 

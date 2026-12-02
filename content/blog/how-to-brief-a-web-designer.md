@@ -76,7 +76,7 @@ Think about the messages you answer over and over. "Do you cover Hinckley?" "Is 
 
 The last section is the practical stuff. Be honest, because a designer can't plan around a budget they don't know.
 
-- **Budget.** Give a number or a range. Our packages are fixed at £499, £799 or £1,199, all one-off, and you can see what's in each on our [services and prices page](../services.html).
+- **Budget.** Give a number or a range. Our packages are fixed at £995, £1,795 or £2,995, all one-off, and you can see what's in each on our [services and prices page](../services.html).
 - **Deadline.** Is there a real date, like a van wrap going on or a new shop opening?
 - **Must-have features.** Online booking, deposits, a gallery, a quote form, a menu.
 - **Nice-to-haves.** Things you'd like but could live without for now.
