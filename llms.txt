@@ -30,6 +30,7 @@
 ## Blog
 
 <!-- AUTO-POSTS:START -->
+- [Plumber Website Must-Haves: A UK Checklist (With Example)](https://yrbnova.com/blog/plumber-website-must-haves.html): What a plumber's website needs to turn panicked searches into booked jobs: emergency info, from prices, Gas Safe details, areas and a tap-to-call button.
 - [The 5 Pages Every Small Business Website Needs (UK)](https://yrbnova.com/blog/pages-every-small-business-website-needs.html): The five pages a small business website actually needs, what goes on each one, and the pages you can safely skip. Real examples, no padding.
 - [How to Brief a Web Designer: A Simple UK Template](https://yrbnova.com/blog/how-to-brief-a-web-designer.html): What to tell a web designer before they start, with a copy-and-fill brief template, so your small business site comes back right first time.
 - [Domain, Hosting and Email Explained in Plain English (UK)](https://yrbnova.com/blog/domain-hosting-email-explained.html): What a domain name, web hosting and business email actually are, what each roughly costs in the UK, who should own them, and the mistakes that lock you out.
