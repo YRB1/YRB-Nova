@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Restaurant and café websites: menus, bookings and the PDF menu problem
 - [ ] Barber shop websites: online booking, prices and showing your cuts
 - [ ] Cleaning business websites: quotes, trust and getting regular customers
 - [ ] How to get more reviews without being awkward about it
@@ -23,6 +22,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Location pages for businesses that cover several towns (without spam)
 
 ## Done
+- [x] 2026-12-06: Restaurant and Café Websites: Ditch the PDF Menu (UK Guide) (restaurant-cafe-website-pdf-menu)
 - [x] 2026-12-04: What Should an Electrician's Website Include? UK Checklist (electrician-website-must-haves)
 - [x] 2026-12-03: Plumber Website Must-Haves: A UK Checklist (With Example) (plumber-website-must-haves)
 - [x] 2026-12-02: The 5 Pages Every Small Business Website Needs (UK) (pages-every-small-business-website-needs)
