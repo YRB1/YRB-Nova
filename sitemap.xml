@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://yrbnova.com/blog/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -385,6 +385,12 @@
     <priority>0.8</priority>
   </url>
 <!-- AUTO-BLOG:START -->
+  <url>
+    <loc>https://yrbnova.com/blog/barber-shop-website.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://yrbnova.com/blog/restaurant-cafe-website-pdf-menu.html</loc>
     <lastmod>2026-12-06</lastmod>
