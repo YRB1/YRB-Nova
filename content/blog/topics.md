@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Cleaning business websites: quotes, trust and getting regular customers
 - [ ] How to get more reviews without being awkward about it
 - [ ] Should you put prices on your website? The case for and against
 - [ ] Website mistakes we see in every free audit
@@ -21,6 +20,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Location pages for businesses that cover several towns (without spam)
 
 ## Done
+- [x] 2026-12-08: Cleaning Business Websites: Quotes, Trust and Regulars (UK) (cleaning-business-website)
 - [x] 2026-12-07: Barber Shop Websites: Booking, Prices and Showing Your Cuts (UK) (barber-shop-website)
 - [x] 2026-12-06: Restaurant and Café Websites: Ditch the PDF Menu (UK Guide) (restaurant-cafe-website-pdf-menu)
 - [x] 2026-12-04: What Should an Electrician's Website Include? UK Checklist (electrician-website-must-haves)
