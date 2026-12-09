@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] How to get more reviews without being awkward about it
 - [ ] Should you put prices on your website? The case for and against
 - [ ] Website mistakes we see in every free audit
 - [ ] How long does it take to build a small business website?
@@ -18,8 +17,19 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Contact form vs WhatsApp button vs phone: which gets more enquiries?
 - [ ] How to write an About page for a one-person business
 - [ ] Location pages for businesses that cover several towns (without spam)
+- [ ] Hairdresser and beauty salon price lists: how to show them on your website
+- [ ] Mobile dog groomer websites: prices by breed, areas covered and booking
+- [ ] Driving instructor websites: lesson prices, areas and pass-rate honesty
+- [ ] Wedding photographer websites: packages, galleries and enquiry forms (UK)
+- [ ] Landscaper and gardener websites: seasonal services, quotes and photos
+- [ ] Locksmith websites: emergency call buttons, call-out fees and trust (UK)
+- [ ] How to reply to a bad Google review (with examples you can copy)
+- [ ] What to put in your website footer (and what to leave out)
+- [ ] Do I need a blog on my small business website? An honest answer
+- [ ] How to choose a business name that works on Google and as a domain
 
 ## Done
+- [x] 2026-12-09: How to Get More Google Reviews Without Being Awkward (UK) (how-to-get-more-google-reviews)
 - [x] 2026-12-08: Cleaning Business Websites: Quotes, Trust and Regulars (UK) (cleaning-business-website)
 - [x] 2026-12-07: Barber Shop Websites: Booking, Prices and Showing Your Cuts (UK) (barber-shop-website)
 - [x] 2026-12-06: Restaurant and Café Websites: Ditch the PDF Menu (UK Guide) (restaurant-cafe-website-pdf-menu)
