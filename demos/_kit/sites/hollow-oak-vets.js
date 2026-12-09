@@ -222,7 +222,7 @@ module.exports = {
         reviewsEyebrow: 'Happy pets, happy owners', reviewsTitle: 'What pet owners say', reviewsLede: 'Example reviews showing how real client feedback would appear on this site.',
         teamEyebrow: 'Our team', teamTitle: 'Gentle hands, big hearts', teamLede: 'Experienced vets and nurses who treat every pet like their own.', teamPageTitle: 'Meet the Hollow Oak team',
         offerEyebrow: 'Pet Health Plans', offerTitle: 'First month of any health plan, free', offerText: 'Vaccinations, flea and worm treatment and two health checks a year, from £16.99 a month. Join now and your first month is on us.', offerCta: 'See health plans & offers',
-        ctaTitle: 'We\'re here when they need us', ctaText: 'Book online in under a minute, or call and our team (or our AI receptionist) will help.',
+        ctaTitle: 'We\'re here when they need us', ctaText: 'Book online in under a minute, or call and our team will help.',
         titleLocations: 'Find a vet near you | 9 South West clinics | Hollow Oak Vets', metaLocations: 'Find your nearest Hollow Oak Vets clinic by postcode or town: Bristol, Bath, Exeter, Taunton, Cheltenham, Gloucester, Swindon, Plymouth and Truro.',
         titleTreatments: 'Vet services & prices | Hollow Oak Vets', metaTreatments: 'Vaccinations, neutering, pet dental care, health plans, microchipping and emergency care at 9 South West clinics, with published prices.',
         titleFees: 'Vet fee guide | Every price published | Hollow Oak Vets', metaFees: 'Our full vet fee guide, published online: consultations, vaccinations, neutering, dental, emergency and out-of-hours prices.',

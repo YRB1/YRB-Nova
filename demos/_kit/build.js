@@ -98,7 +98,7 @@ ${(page.schema || []).map(j => `<script type="application/ld+json">\n${JSON.stri
                 <a class="k-logo" href="index.html">${S.logo}<span>${S.logoText}</span></a>
                 <p style="margin-top:14px">${esc(S.copy.footerAbout)}</p>
                 <p><a href="tel:${tel(S.phone)}"><strong>${esc(S.phone)}</strong></a><br><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>
-                <p class="k-badge-247"><i aria-hidden="true"></i>24/7 calls answered</p>
+                <p class="k-badge-247"><i aria-hidden="true"></i>Book online 24/7</p>
             </div>
             <div>
                 <h2>Our ${esc(S.copy.unitPlural)}</h2>
@@ -183,7 +183,8 @@ ${(page.schema || []).map(j => `<script type="application/ld+json">\n${JSON.stri
         ${limit ? `<p class="k-center" style="margin-top:22px"><a class="k-btn k-btn-ghost" href="locations.html">See all ${S.practices.length} ${esc(S.copy.unitPlural)}</a></p>` : ''}
     </div>
 </section>`;
-    const aiCall = (ids = S.callIds) => `<section class="k-section" id="ai-receptionist" aria-labelledby="ai-h">${glow()}
+    const aiCall = () => ''; // AI receptionist section removed (Dec 2026)
+    const aiCallOld = (ids = S.callIds) => `<section class="k-section" id="ai-receptionist" aria-labelledby="ai-h">${glow()}
     <div class="k-container">
         <div class="k-center k-reveal"><p class="k-eyebrow">${esc(S.copy.aiEyebrow)}</p><h2 id="ai-h">${esc(S.copy.aiTitle)}</h2><p class="k-lede">${esc(S.copy.aiLede)}</p>
             <p><span class="k-badge-247"><i aria-hidden="true"></i>24/7 calls answered</span></p>
@@ -447,7 +448,7 @@ ${reviews()}`);
 <h1>Privacy policy</h1>
 <p class="k-lede">Your privacy matters to us. This page explains what we collect and why, in plain English.</p>
 <h2 style="font-size:1.4rem">What we collect</h2>
-<ul class="k-list"><li>Details you give us when you book or sign up: name, contact details and appointment information.</li><li>${esc(S.copy.privacyHealth)}</li><li>Call recordings and transcripts when you phone us, including calls answered by our AI receptionist, to manage your booking and improve our service.</li></ul>
+<ul class="k-list"><li>Details you give us when you book or sign up: name, contact details and appointment information.</li><li>${esc(S.copy.privacyHealth)}</li><li>Call recordings and transcripts when you phone us, to manage your booking and improve our service.</li></ul>
 <h2 style="font-size:1.4rem">How we use it</h2>
 <p>To book and manage your appointments, send reminders and provide care. We never sell your information. Health information is handled as special category data under UK GDPR.</p>
 <h2 style="font-size:1.4rem">Your rights</h2>

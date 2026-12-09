@@ -225,7 +225,7 @@ module.exports = {
         reviewsEyebrow: 'Patient stories', reviewsTitle: 'What our patients say', reviewsLede: 'Example reviews showing how real patient feedback would appear on this site.',
         teamEyebrow: 'Our team', teamTitle: 'Dentists who put you at ease', teamLede: 'Experienced, friendly clinicians who take the time to listen. You\'ll always know who\'s looking after you.', teamPageTitle: 'Meet the Brightwell team',
         offerEyebrow: 'New patients', offerTitle: 'New patient exam, X-rays & hygiene clean for £99', offerText: 'Usually £140. Join Brightwell and get a full check-up, any X-rays you need and a hygienist clean in one visit.', offerCta: 'Claim the new patient offer',
-        ctaTitle: 'Ready when you are', ctaText: 'Book online in under a minute, or call and our team (or our AI receptionist) will help.',
+        ctaTitle: 'Ready when you are', ctaText: 'Book online in under a minute, or call and our team will help.',
         titleLocations: 'Find a dentist near you | 12 Midlands practices | Brightwell Dental', metaLocations: 'Find your nearest Brightwell Dental practice by postcode or town. 12 practices across Nottingham, Derby, Leicester, Birmingham, Coventry and the Midlands.',
         titleTreatments: 'Dental treatments & prices | Brightwell Dental Group', metaTreatments: 'Check-ups, hygiene, clear aligners, implants, whitening, bonding and emergency dentistry at 12 Midlands practices, with clear "from" prices.',
         titleFees: 'Dental price list | NHS & private fees | Brightwell Dental', metaFees: 'Our full private price list and NHS band information, with 0% finance on larger treatments. No hidden costs, ever.',

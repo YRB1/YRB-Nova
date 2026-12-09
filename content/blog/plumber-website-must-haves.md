@@ -33,7 +33,7 @@ Look at the cover picture at the top of this post. The EliteFlow services page l
 
 On a phone, the number should be tappable and stay in reach. EliteFlow keeps a round call button floating in the corner on every page, so it's always one tap away.
 
-One honest warning. Only promise 24/7 if someone really answers at 3am. If that someone is you and you'd rather sleep, our post on an [AI receptionist for a one-person business](ai-receptionist-for-one-person-business.html) covers how the late calls can be picked up and passed on.
+One honest warning. Only promise 24/7 if someone really answers at 3am. If that someone is you and you'd rather sleep, list your real hours and put a callback form next to the number so late callers can still leave the job with you.
 
 ## Show from prices for your common jobs
 

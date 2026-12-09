@@ -223,7 +223,7 @@ module.exports = {
         reviewsEyebrow: 'Patient stories', reviewsTitle: 'Back to doing what they love', reviewsLede: 'Example reviews showing how real patient feedback would appear on this site.',
         teamEyebrow: 'Our physios', teamTitle: 'Physios who explain, not just treat', teamLede: 'Experienced physiotherapists and sports therapists across all four clinics.', teamPageTitle: 'Meet our physios',
         offerEyebrow: 'New patients', offerTitle: '£15 off your first assessment', offerText: 'New to Halden? Your first physio assessment is £40 instead of £55 this month, at any of our four clinics.', offerCta: 'Claim new patient offer',
-        ctaTitle: 'Ready to feel better?', ctaText: 'Book online in under a minute, or call any time and our AI receptionist will help.',
+        ctaTitle: 'Ready to feel better?', ctaText: 'Book online in under a minute, or call and our team will help.',
         titleLocations: 'Our clinics | Leicester, Loughborough, Nottingham, Derby | Halden Physio', metaLocations: 'Find your nearest Halden Physio clinic in Leicester, Loughborough, Nottingham or Derby.',
         titleTreatments: 'Physiotherapy treatments | Halden Physio', metaTreatments: 'Physio assessments, sports massage, back and neck pain treatment, post-surgery rehab and shockwave therapy at 4 Halden clinics.',
         titleFees: 'Prices | Halden Physio', metaFees: 'Our full price list for physiotherapy, rehab, sports massage, acupuncture and shockwave therapy.',

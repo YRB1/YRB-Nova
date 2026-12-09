@@ -211,7 +211,7 @@ module.exports = {
         reviewsEyebrow: 'Client stories', reviewsTitle: 'In our clients\' words', reviewsLede: 'Example reviews showing how real client feedback would appear on this site.',
         teamEyebrow: 'Our practitioners', teamTitle: 'Medical experts with an artist\'s eye', teamLede: 'Doctors, prescribers and dermatologists who share one philosophy: enhance, never change.', teamPageTitle: 'Meet our practitioners',
         offerEyebrow: 'Lumen Membership', offerTitle: 'Membership from £49 a month', offerText: 'A monthly clinical facial or peel, 10% off treatments and priority booking. Join this month and your first facial is complimentary.', offerCta: 'Explore membership',
-        ctaTitle: 'Begin with a conversation', ctaText: 'Book a consultation online, or call our concierge team (or our AI concierge) any time.',
+        ctaTitle: 'Begin with a conversation', ctaText: 'Book a consultation online, or call our concierge team.',
         titleLocations: 'Our clinics | London, Manchester, Leeds, Bristol, Edinburgh | Lumen', metaLocations: 'Find your nearest Lumen Skin Clinic: Marylebone, Chelsea, Manchester, Leeds, Clifton (Bristol) and Edinburgh.',
         titleTreatments: 'Aesthetic & dermatology treatments | Lumen Skin Clinic', metaTreatments: 'Prescriber-led anti-wrinkle consultations, skin boosters, consultant dermatology and laser resurfacing at 6 Lumen clinics.',
         titleFees: 'Price guide | Lumen Skin Clinic', metaFees: 'Our full price guide for consultations, injectable treatments, laser, skin treatments and dermatology.',

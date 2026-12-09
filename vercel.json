@@ -16,7 +16,12 @@
       "source": "/healthcare.html",
       "destination": "/",
       "permanent": false
-    }
+    },
+    { "source": "/voicedesk.html", "destination": "/services.html", "permanent": true },
+    { "source": "/voicedesk", "destination": "/services.html", "permanent": true },
+    { "source": "/patient-capture.html", "destination": "/services.html", "permanent": true },
+    { "source": "/patient-capture", "destination": "/services.html", "permanent": true },
+    { "source": "/blog/ai-receptionist-for-one-person-business.html", "destination": "/blog/", "permanent": true }
   ],
   "headers": [
     {

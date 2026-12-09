@@ -10,16 +10,12 @@
 - [Web design in Leicester](https://yrbnova.com/web-design-leicester.html): Leicestershire-based studio serving local businesses.
 - [Websites for electricians](https://yrbnova.com/websites-for-electricians.html)
 - [Websites for plumbers](https://yrbnova.com/websites-for-plumbers.html)
-- [Websites for plumbers in Leicester](https://yrbnova.com/websites-for-plumbers-leicester.html): plumber websites plus the VoiceDesk AI receptionist for Leicester and Leicestershire.
+- [Websites for plumbers in Leicester](https://yrbnova.com/websites-for-plumbers-leicester.html): plumber websites for Leicester and Leicestershire.
 - [Websites for restaurants and cafés](https://yrbnova.com/websites-for-restaurants.html)
 - [Websites for barbers](https://yrbnova.com/websites-for-barbers.html)
 - [Websites for cleaning companies](https://yrbnova.com/websites-for-cleaners.html)
 - [Web design in Loughborough](https://yrbnova.com/web-design-loughborough.html)
 - [Web design in Nottingham](https://yrbnova.com/web-design-nottingham.html)
-
-## AI receptionist
-
-- [YRB VoiceDesk AI receptionist](https://yrbnova.com/voicedesk.html): answers calls 24/7, books appointments, transfers urgent calls to a human. £299/month + £500 setup (setup waived with a new website).
 
 ## About
 
@@ -48,7 +44,6 @@
 - [Do I Need a Privacy Policy and Cookie Banner? (UK Guide)](https://yrbnova.com/blog/privacy-policy-and-cookie-banner-uk.html): Got a contact form or booking page? Here's what UK law expects from a small business website on privacy policies and cookie banners, including the 2026 changes.
 - [How to Write a Services Page That Gets Enquiries (UK Guide)](https://yrbnova.com/blog/how-to-write-a-services-page.html): Most services pages list what you do and stop there. Here's how to write one that answers the real questions and gets people to call, with examples.
 - [Why Is My Website Slow on Phones? The 5 Usual Culprits](https://yrbnova.com/blog/why-is-my-website-slow-on-phones.html): Your site loads fine on the office wifi and crawls on a phone. Here are the five usual reasons, how to test it for free, and what to fix first.
-- [AI Receptionist for a One-Person Business: How It Works (UK)](https://yrbnova.com/blog/ai-receptionist-for-one-person-business.html): Missed calls while you're on a job? Here's how an AI receptionist answers, books and passes on urgent calls, what it costs, and when it isn't worth it.
 - [How to Take Deposits Online and Cut No-Shows (UK Guide)](https://yrbnova.com/blog/taking-deposits-to-stop-no-shows.html): A practical guide to booking deposits for salons, barbers, detailers and clinics: how much to charge, how to word your rules, and how to take the money.
 - [How to Get Your Business on Google Maps: Step by Step (UK)](https://yrbnova.com/blog/google-business-profile-setup.html): How to add or claim your free Google Business Profile, get verified, set service areas, and fill it in properly so local customers find you on Maps.
 - [What Should Be on a Tradesperson's Homepage? A Checklist](https://yrbnova.com/blog/tradesperson-homepage-checklist.html): A top-to-bottom checklist for a tradesperson's homepage: what goes above the fold, where prices and reviews sit, what to cut, and a five-minute test.
