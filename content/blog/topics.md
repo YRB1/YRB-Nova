@@ -3,9 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Should you put prices on your website? The case for and against
-- [ ] Website mistakes we see in every free audit
-- [ ] How long does it take to build a small business website?
 - [ ] What happens after your website goes live (the bit nobody tells you)
 - [ ] Roofer website must-haves (with our Summit and Slate concept site)
 - [ ] Physio and sports massage clinic websites: booking, fees and trust
@@ -29,6 +26,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] How to choose a business name that works on Google and as a domain
 
 ## Done
+- [x] 2026-12-10: How Long Does It Take to Build a Small Business Website? (UK) (how-long-to-build-a-website)
 - [x] 2026-12-09: How to Get More Google Reviews Without Being Awkward (UK) (how-to-get-more-google-reviews)
 - [x] 2026-12-08: Cleaning Business Websites: Quotes, Trust and Regulars (UK) (cleaning-business-website)
 - [x] 2026-12-07: Barber Shop Websites: Booking, Prices and Showing Your Cuts (UK) (barber-shop-website)
@@ -56,3 +54,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [x] 2026-11-09: Website vs Instagram: Which Does a Small Business Actually Need? (website-vs-instagram)
 - [x] 2026-11-09: Why "DM for Price" Is Costing You Customers (dm-for-price)
 - [x] 2026-11-07: Two real businesses, two new websites (case-studies-otr-detailing-styled-by-ky)
+
+## Skipped (would repeat an existing post)
+- 2026-12-10: Should you put prices on your website? The case for and against (already covered by dm-for-price)
+- 2026-12-10: Website mistakes we see in every free audit (overlaps signs-website-losing-customers, and we have no audit data to quote)
