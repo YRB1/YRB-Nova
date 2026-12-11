@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] What happens after your website goes live (the bit nobody tells you)
 - [ ] Roofer website must-haves (with our Summit and Slate concept site)
 - [ ] Physio and sports massage clinic websites: booking, fees and trust
 - [ ] Dentist website checklist: fees pages, treatments and new patients
@@ -26,6 +25,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] How to choose a business name that works on Google and as a domain
 
 ## Done
+- [x] 2026-12-11: What Happens After Your Website Goes Live? A UK Checklist (after-your-website-goes-live)
 - [x] 2026-12-10: How Long Does It Take to Build a Small Business Website? (UK) (how-long-to-build-a-website)
 - [x] 2026-12-09: How to Get More Google Reviews Without Being Awkward (UK) (how-to-get-more-google-reviews)
 - [x] 2026-12-08: Cleaning Business Websites: Quotes, Trust and Regulars (UK) (cleaning-business-website)
