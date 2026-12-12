@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://yrbnova.com/blog/index.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -373,6 +373,12 @@
     <priority>0.8</priority>
   </url>
 <!-- AUTO-BLOG:START -->
+  <url>
+    <loc>https://yrbnova.com/blog/roofer-website-must-haves.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://yrbnova.com/blog/after-your-website-goes-live.html</loc>
     <lastmod>2026-12-11</lastmod>
