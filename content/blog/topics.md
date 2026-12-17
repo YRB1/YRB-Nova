@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] How to write an FAQ page that answers what customers actually ask
 - [ ] What is a Google Business Profile post and is it worth doing?
 - [ ] Contact form vs WhatsApp button vs phone: which gets more enquiries?
 - [ ] How to write an About page for a one-person business
@@ -18,8 +17,19 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] What to put in your website footer (and what to leave out)
 - [ ] Do I need a blog on my small business website? An honest answer
 - [ ] How to choose a business name that works on Google and as a domain
+- [ ] Nail technician websites: price lists, infills and online booking (UK)
+- [ ] Tattoo studio websites: portfolios, deposits and consultation forms
+- [ ] Window cleaner websites: areas, regular rounds and easy sign-up (UK)
+- [ ] Car mechanic and garage websites: MOT prices, booking and trust (UK)
+- [ ] Removals company websites: quote forms, insurance and moving day FAQs
+- [ ] Dog walker and pet sitter websites: prices, areas and handing over keys
+- [ ] How to write a cancellation policy for your website (with wording to copy)
+- [ ] "From" prices explained: how to show prices when every job is different
+- [ ] Website accessibility basics for small businesses (UK, plain English)
+- [ ] Childminder websites: fees, availability and what parents want to see (UK)
 
 ## Done
+- [x] 2026-12-17: How to Write an FAQ Page Customers Actually Use (UK Guide) (how-to-write-an-faq-page)
 - [x] 2026-12-16: Gym and Personal Trainer Websites: Prices, Classes and Sign-Ups (gym-personal-trainer-website)
 - [x] 2026-12-15: Vet Practice Websites: Fees, Emergencies and New Clients (UK) (vet-practice-website)
 - [x] 2026-12-14: Dentist Website Checklist: Fees, Treatments and New Patients (dentist-website-checklist)
