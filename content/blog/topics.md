@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] How to write an About page for a one-person business
 - [ ] Location pages for businesses that cover several towns (without spam)
 - [ ] Hairdresser and beauty salon price lists: how to show them on your website
 - [ ] Mobile dog groomer websites: prices by breed, areas covered and booking
@@ -27,6 +26,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Childminder websites: fees, availability and what parents want to see (UK)
 
 ## Done
+- [x] 2026-12-20: How to Write an About Page for a One-Person Business (UK) (about-page-one-person-business)
 - [x] 2026-12-19: Contact Form, WhatsApp or Phone: Which Should Your Website Use? (contact-form-vs-whatsapp-vs-phone)
 - [x] 2026-12-18: Are Google Business Profile Posts Worth It? A Plain UK Guide (google-business-profile-posts)
 - [x] 2026-12-17: How to Write an FAQ Page Customers Actually Use (UK Guide) (how-to-write-an-faq-page)
