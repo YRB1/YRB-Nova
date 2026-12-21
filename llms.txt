@@ -26,6 +26,7 @@
 ## Blog
 
 <!-- AUTO-POSTS:START -->
+- [Location Pages for Several Towns: How to Do It Without Spam](https://yrbnova.com/blog/location-pages-for-several-towns.html): Cover several towns? How to decide which ones deserve their own page, what to put on each one, and how to avoid the copy-and-paste pages Google calls doorways.
 - [How to Write an About Page for a One-Person Business (UK)](https://yrbnova.com/blog/about-page-one-person-business.html): How to write an About page when the business is just you: what to say, what to skip, how to show proof without fake numbers, and a simple template to copy.
 - [Contact Form, WhatsApp or Phone: Which Should Your Website Use?](https://yrbnova.com/blog/contact-form-vs-whatsapp-vs-phone.html): Contact form, WhatsApp button or phone number? When each one suits a UK small business, how to set it up properly and why one main button per page helps.
 - [Are Google Business Profile Posts Worth It? A Plain UK Guide](https://yrbnova.com/blog/google-business-profile-posts.html): What Google Business Profile posts are, the three types, where people see them and whether they're worth ten minutes a month for a small UK business.
