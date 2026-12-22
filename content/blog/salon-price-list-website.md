@@ -11,7 +11,7 @@ ctaText: Send us your current site, booking page or Instagram. Our free audit wi
 
 A client books "balayage from £85" online. Three hours later she's at the till, the total says £160, and the whole salon goes quiet while you explain toner, extra length and a bond treatment she doesn't remember agreeing to.
 
-Nobody did anything wrong there. The price list just didn't say enough. This post is about fixing that on your website, for hair salons, beauty rooms, nail techs and brow and lash artists.
+The stylist did nothing wrong, and neither did the client. The price list just didn't say enough. This post is about fixing that on your website, for hair salons, beauty rooms, nail techs and brow and lash artists.
 
 ## Put the list on the page as text, not a photo of your menu
 
@@ -31,9 +31,9 @@ So group the list by what people want done:
 
 Inside each group, put the thing people book most at the top. If most of your bookings are a cut and blow-dry, don't make people scroll past hair-up styling to find it. You know your own top sellers better than any template does.
 
-Here's how one of our concept sites does it. Lumen Skin Clinic is a demo we built to show what a clinic site could look like, not a real business, but the layout works for any salon:
+One of our concept sites shows the idea. Lumen Skin Clinic is a demo we built to show what a clinic site could look like, not a real business, but the layout works for any salon:
 
-![The Lumen Skin Clinic concept site's price guide on a phone. Under the heading Injectable treatments, a short line explains that prescription-only treatments are only provided after a face-to-face consultation with a qualified medical prescriber. Below, a treatment and price table lists anti-wrinkle treatment for one area at £199 and three areas at £339, both marked Following consultation, skin boosters at £295 per session, and dermal filler from £295. A Book a consultation button and a Call button sit along the bottom of the screen](/blog/img/lumen-skin-price-guide-mobile-injectables.webp "A concept clinic, not a real one. Every row has a name, a price and one short line saying what the price covers. Nobody has to pinch and zoom a photo of a menu.")
+![The Lumen Skin Clinic concept site's price guide on a phone. Under the heading Injectable treatments, a short line explains that prescription-only treatments are only provided after a face-to-face consultation with a qualified medical prescriber. Below, a treatment and price table lists anti-wrinkle treatment for one area at £199 and three areas at £339, both marked Following consultation, skin boosters at £295 per session, and dermal filler from £295. A Book a consultation button and a Call button sit along the bottom of the screen](/blog/img/lumen-skin-price-guide-mobile-injectables.webp "A concept clinic, not a real one. Every row has a name, a price and one short line saying what the price covers. No pinching and zooming a photo of a menu.")
 
 Notice the small grey line under each treatment: "per session", "per area", "following consultation". That one line is where most arguments at the till are won or lost.
 
@@ -48,7 +48,7 @@ Under every "from" price, say in plain words what pushes it up:
 - **Time:** a full head of extensions or a big colour correction.
 - **Consultation first:** for anything you can't price without seeing it.
 
-Lumen's consultation fees carry a short line that does a lot of work: "Redeemable against treatment". If your consultation or patch test fee comes off the final bill, say so. People are far happier to pay £10 upfront if they know they get it back.
+Lumen's consultation fees carry a short, useful line: "Redeemable against treatment". If your consultation or patch test fee comes off the final bill, say so. People are far happier to pay £10 upfront if they know they get it back.
 
 We go deeper on pricing work that varies in our post on [why "DM for price" costs you customers](dm-for-price.html).
 
@@ -56,19 +56,23 @@ We go deeper on pricing work that varies in our post on [why "DM for price" cost
 
 Lots of salons charge more for a senior stylist than a newer one. That's fair, but "Level 1, Level 2, Level 3" means nothing to a client.
 
-Give each level one sentence: who they are and why the price is different. For example, "Stylist: fully qualified. Senior stylist: more experience, and the one to book for big colour changes." Then show the price for each level side by side in one row, so nobody has to cross-reference two tables.
+Give each level one sentence: who they are and why the price is different. For example, "Stylist: fully qualified. Senior stylist: more experience, and the one to book for big colour changes." Then show the price for each level side by side in one row, so clients don't have to cross-reference two tables.
 
-If you're a one-person business, you can skip all this. One name, one price. Lovely.
+If you're a one-person business, you can skip all this. One name, one price, job done.
 
 ## Put the time next to the price
 
 A client booking in her lunch hour needs to know a gel infill takes 45 minutes, not 90. Put the length of each appointment next to the price.
 
-Our Blade & Crown concept barber shows how clean a simple list can be. It's a demo site, not a real shop:
+The booking page on our Blade & Crown concept barber (a demo, not a real shop) shows both on every button:
+
+![Step 1, Choose a service, on the booking page of our Blade and Crown concept barber site on a phone. Six buttons in a grid each show a service, its length and its price: Skin Fade 45 mins £24, Classic Cut 30 mins £20, Cut and Beard 60 mins £35, Hot Towel Shave 40 mins £22, Beard Sculpt 20 mins £15 and Kids' Cut 25 mins £14](/blog/img/blade-crown-booking-times-and-prices-mobile.webp "Name, minutes, price, on one button. A client can see a Cut and Beard is an hour before she books it into a 45-minute lunch break.")
+
+The prices page on the same demo keeps it even simpler:
 
 ![The prices page of our Blade and Crown concept barber site, with haircuts listed one per row, each with a one-line description and a price on the right, such as a skin fade blended down to the skin at £24 and a classic cut at £20](/blog/img/blade-crown-price-list.webp "A concept barber, not a real one. One row per service, one line of description, price on the right. Salons can steal this layout wholesale.")
 
-Every row says what you get ("blended down to the skin, finished with a line-up"), not just the price. That's the bit most salon menus leave out.
+Every row says what you get ("blended down to the skin, finished with a line-up"), not just the price. Most salon menus leave that line out.
 
 :::case Styled By KY | Afro and black hair specialist, Derby
 Deborah's hair is priced by style and length, which is exactly the kind of list that usually ends up as "DM for price".
@@ -80,12 +84,14 @@ Deborah's hair is priced by style and length, which is exactly the kind of list 
 
 ## Write the small print next to the prices
 
-Some things belong on the price list itself, not buried on a policy page nobody opens:
+Some things belong on the price list itself, not buried on a policy page that never gets opened:
 
 - **Patch tests.** If you need one before colour, lash tints or brow tints, say so, and say how far ahead the client needs to come in. Use whatever your product instructions and insurer ask for.
 - **Deposits.** How much, and whether it comes off the bill. Our guide to [taking deposits online](taking-deposits-to-stop-no-shows.html) covers the wording.
 - **Cancellation and lateness.** One line each, with a link to the full policy.
 - **Price changes.** "Prices updated January 2027" tells regulars the list is current, and saves you the "but it said £45 last time" chat.
+
+![The Combos section of the Blade and Crown concept barber's prices page: Cut and Beard, any haircut plus a full beard sculpt, £35; The Crown Package, cut, hot towel shave, face mask and hair product to take home, £55; Father and Son, two haircuts, one adult and one under 12, £30. Underneath, one line reads Students get 10% off Monday to Thursday with valid ID. Card and contactless accepted](/blog/img/blade-crown-combos-and-small-print.webp "Look at the line at the bottom: the discount rule and how to pay, sitting right under the prices instead of on a separate page.")
 
 ## Keep one price list and use it everywhere
 
