@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Driving instructor websites: lesson prices, areas and pass-rate honesty
 - [ ] Wedding photographer websites: packages, galleries and enquiry forms (UK)
 - [ ] Landscaper and gardener websites: seasonal services, quotes and photos
 - [ ] Locksmith websites: emergency call buttons, call-out fees and trust (UK)
@@ -23,6 +22,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Childminder websites: fees, availability and what parents want to see (UK)
 
 ## Done
+- [x] 2026-12-24: Driving Instructor Websites: Lesson Prices, Areas and Pass Rates (driving-instructor-website)
 - [x] 2026-12-23: Mobile Dog Groomer Websites: Prices by Size, Areas and Booking (mobile-dog-groomer-website)
 - [x] 2026-12-22: Hair and Beauty Salon Price Lists: How to Show Them Online (UK) (salon-price-list-website)
 - [x] 2026-12-21: Location Pages for Several Towns: How to Do It Without Spam (location-pages-for-several-towns)
