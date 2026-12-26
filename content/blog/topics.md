@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Landscaper and gardener websites: seasonal services, quotes and photos
 - [ ] Locksmith websites: emergency call buttons, call-out fees and trust (UK)
 - [ ] How to reply to a bad Google review (with examples you can copy)
 - [ ] What to put in your website footer (and what to leave out)
@@ -21,6 +20,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Childminder websites: fees, availability and what parents want to see (UK)
 
 ## Done
+- [x] 2026-12-26: Landscaper and Gardener Websites: Services, Quotes and Photos (landscaper-gardener-website)
 - [x] 2026-12-25: Wedding Photographer Websites: Packages, Galleries and Enquiries (wedding-photographer-website)
 - [x] 2026-12-24: Driving Instructor Websites: Lesson Prices, Areas and Pass Rates (driving-instructor-website)
 - [x] 2026-12-23: Mobile Dog Groomer Websites: Prices by Size, Areas and Booking (mobile-dog-groomer-website)
