@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Locksmith websites: emergency call buttons, call-out fees and trust (UK)
 - [ ] How to reply to a bad Google review (with examples you can copy)
 - [ ] What to put in your website footer (and what to leave out)
 - [ ] Do I need a blog on my small business website? An honest answer
@@ -18,8 +17,19 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] "From" prices explained: how to show prices when every job is different
 - [ ] Website accessibility basics for small businesses (UK, plain English)
 - [ ] Childminder websites: fees, availability and what parents want to see (UK)
+- [ ] Pest control websites: call-out prices, treatments and what happens next (UK)
+- [ ] Carpet cleaner websites: prices per room, drying times and booking (UK)
+- [ ] Aerial and satellite installer websites: areas, prices and same-day jobs
+- [ ] Handyman websites: hourly rates, minimum charges and job lists (UK)
+- [ ] Tutor websites: subjects, hourly prices and booking a trial lesson (UK)
+- [ ] How to write a "how it works" section for a service business
+- [ ] Should my website show my home address? Service-area businesses explained
+- [ ] What to put on a 404 page for a small business website
+- [ ] Opening hours on your website and Google: keeping them matching (UK)
+- [ ] Florist websites: delivery areas, order cut-off times and occasions (UK)
 
 ## Done
+- [x] 2026-12-27: Locksmith Websites: Call Buttons, Call-Out Fees and Trust (UK) (locksmith-website)
 - [x] 2026-12-26: Landscaper and Gardener Websites: Services, Quotes and Photos (landscaper-gardener-website)
 - [x] 2026-12-25: Wedding Photographer Websites: Packages, Galleries and Enquiries (wedding-photographer-website)
 - [x] 2026-12-24: Driving Instructor Websites: Lesson Prices, Areas and Pass Rates (driving-instructor-website)
