@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Do I need a blog on my small business website? An honest answer
 - [ ] How to choose a business name that works on Google and as a domain
 - [ ] Nail technician websites: price lists, infills and online booking (UK)
 - [ ] Tattoo studio websites: portfolios, deposits and consultation forms
@@ -27,6 +26,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Florist websites: delivery areas, order cut-off times and occasions (UK)
 
 ## Done
+- [x] 2026-12-30: Do I Need a Blog on My Business Website? A Straight Answer (do-i-need-a-blog-small-business-website)
 - [x] 2026-12-29: What to Put in Your Website Footer (and What to Leave Out) (website-footer-what-to-include)
 - [x] 2026-12-28: How to Reply to a Bad Google Review (With Examples to Copy) (reply-to-bad-google-review)
 - [x] 2026-12-27: Locksmith Websites: Call Buttons, Call-Out Fees and Trust (UK) (locksmith-website)
