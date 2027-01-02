@@ -3,7 +3,6 @@
 Take the first unticked topic. Topics can be reworded to target the phrase people actually search. Add new ideas at the bottom when the list gets short (aim to keep 20+ queued).
 
 ## Queue
-- [ ] Tattoo studio websites: portfolios, deposits and consultation forms
 - [ ] Window cleaner websites: areas, regular rounds and easy sign-up (UK)
 - [ ] Car mechanic and garage websites: MOT prices, booking and trust (UK)
 - [ ] Removals company websites: quote forms, insurance and moving day FAQs
@@ -24,6 +23,7 @@ Take the first unticked topic. Topics can be reworded to target the phrase peopl
 - [ ] Florist websites: delivery areas, order cut-off times and occasions (UK)
 
 ## Done
+- [x] 2027-01-02: Tattoo Studio Websites: Portfolios, Deposits and Consultations (tattoo-studio-website)
 - [x] 2027-01-01: Nail Technician Websites: Price Lists, Infills and Booking (UK) (nail-technician-website)
 - [x] 2026-12-31: How to Choose a Business Name for Google and a Domain (UK) (how-to-choose-a-business-name-google-domain)
 - [x] 2026-12-30: Do I Need a Blog on My Business Website? A Straight Answer (do-i-need-a-blog-small-business-website)
